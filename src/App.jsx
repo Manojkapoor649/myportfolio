@@ -39,7 +39,7 @@ function App() {
           </div>
 
           <div className="hero-visual">
-            <img src={heroImage} alt="Illustration of a developer working on a laptop" loading="lazy" />
+            {/* <img src={heroImage} alt="Illustration of a developer working on a laptop" loading="lazy" /> */}
           </div>
         </div>
       </header>
